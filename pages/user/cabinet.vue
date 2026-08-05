@@ -70,7 +70,6 @@ export default {
     },
     toggleEdit() {
       if (this.isEditing) {
-        // Тут можна додати логіку збереження (API запит)
         console.log('Дані збережено:', this.user);
       }
       this.isEditing = !this.isEditing;

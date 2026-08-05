@@ -3,10 +3,8 @@
     <div class="container__main-reviewed-title">Рекомендовані товари</div>
 
     <div class="carousel__wrapper">
-      <!-- Ліва стрілка -->
       <button class="carousel__arrow left" @click="prevSlide">&#10094;</button>
 
-      <!-- Слайдер -->
       <div class="carousel">
         <div class="carousel__track-wrapper">
           <div
@@ -31,7 +29,6 @@
         </div>
       </div>
 
-      <!-- Права стрілка -->
       <button class="carousel__arrow right" @click="nextSlide">&#10095;</button>
     </div>
   </section>
@@ -71,7 +68,7 @@ export default {
         return;
       }
       const slide = slides[0];
-      this.slideWidth = slide.offsetWidth + 20; // +gap
+      this.slideWidth = slide.offsetWidth + 20;
     },
     nextSlide() {
       if (this.currentIndex < this.getRecommended.length - 1) {

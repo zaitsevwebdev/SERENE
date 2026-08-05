@@ -15,7 +15,6 @@
       <li>💬 Instagram: @serene.store</li>
     </ul>
 
-    <!-- ✅ Блок FAQ для швидких відповідей -->
     <div class="container__main-support-faq">
       <h2>Поширені питання</h2>
       <ul>

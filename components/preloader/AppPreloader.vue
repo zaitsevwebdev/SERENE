@@ -15,7 +15,6 @@
 export default {
   mounted() {
     window.addEventListener('load', () => {
-      // Прибираємо прелоадер після всіх анімацій
       setTimeout(() => {
         document.querySelector('.preloader').classList.add('hide');
       }, 2500);

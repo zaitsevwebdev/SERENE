@@ -3,12 +3,10 @@
         <div class="container__main-comments-title">Відгуки наших клієнтів</div>
 
         <div class="container__main-comments-carousel-wrapper">
-            <!-- Ліва стрілка -->
             <button class="container__main-comments-carousel-arrow left" @click="prevSlide">
                 <i class="fa-solid fa-arrow-left fa-lg" style="color: #000000;"></i>
             </button>
 
-            <!-- Слайдер -->
             <div class="container__main-comments-carousel">
                 <div class="container__main-comments-carousel-track-wrapper">
                     <div class="container__main-comments-carousel-track"
@@ -27,7 +25,6 @@
                 </div>
             </div>
 
-            <!-- Права стрілка -->
             <button class="container__main-comments-carousel-arrow right" @click="nextSlide">
                 <i class="fa-solid fa-arrow-right fa-lg" style="color: #000000;"></i>
             </button>
