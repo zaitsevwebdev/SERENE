@@ -2,9 +2,9 @@
     <section class="container__main">
         <div class="container__main-block">
             <div class="container__main-block-category">
-                <div class="container__main-block-category-blocks" v-if="getCategories.length">
+                <div class="container__main-block-category-blocks" v-if="displayedCategories.length">
                     <div class="container__main-block-category-blocks-wrapper"
-                        v-for="(category, index) in getCategories" :key="index">
+                        v-for="(category, index) in displayedCategories" :key="category.id || index">
                         <div class="container__main-block-category-blocks-wrapper-img">
                             <img :src="category.image" :alt="category.name" />
                         </div>
@@ -28,6 +28,9 @@ export default {
     },
     computed: {
         ...mapGetters('category', ['getCategories']),
+        displayedCategories() {
+            return this.getCategories.slice(0, 5);
+        }
     },
 }
 </script>
